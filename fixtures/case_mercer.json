@@ -1,0 +1,24 @@
+{
+  "case_id": "CRIM-2026-0042",
+  "title": "State v. Mercer Logistics Ltd.",
+  "jurisdiction": "Example Criminal Code (v2026)",
+  "as_of_date": "2026-06-01",
+  "summary": "Prosecution alleges Mercer Logistics knowingly undervalued customs declarations; defence argues good-faith broker reliance.",
+  "burden_of_proof": "beyond_reasonable_doubt",
+  "elements": ["material_misrepresentation", "mens_rea", "intent_to_evade"],
+  "exhibits": {
+    "EX-04": {"exhibit_id": "EX-04", "label": "Operations email chain", "admissible": true},
+    "EX-12": {"exhibit_id": "EX-12", "label": "Freight broker audit", "admissible": true},
+    "EX-BAD": {"exhibit_id": "EX-BAD", "label": "Unauthenticated memo", "admissible": false, "exclusion_reason": "Missing EVID-65B certificate"}
+  },
+  "arguments": [
+    {"arg_id": "P1", "side": "prosecution", "target_element": "material_misrepresentation", "claim": "Declared values diverged from invoices.", "doc_id": "CASE-2022-031", "pin_cite": "p. 3, para. 1", "exhibit_ids": ["EX-04"]},
+    {"arg_id": "P2", "side": "prosecution", "target_element": "mens_rea", "claim": "Emails show knowing undervaluation.", "doc_id": "CASE-2021-014", "pin_cite": "p. 8, para. 3", "exhibit_ids": ["EX-04"]},
+    {"arg_id": "D1", "side": "defence", "target_element": "mens_rea", "claim": "Broker audits support good-faith reliance.", "doc_id": "CASE-2019-088", "pin_cite": "p. 15, para. 2", "exhibit_ids": ["EX-12"]}
+  ],
+  "turns": [
+    {"turn_id": "T1", "speaker": "prosecution", "text": "EX-04 shows deliberate undervaluation.", "tactical_note": "Lead with authenticated records."},
+    {"turn_id": "T2", "speaker": "judge", "text": "Does EX-12 rebut mens rea across all shipments?", "tactical_note": "Isolate contested intent."},
+    {"turn_id": "T3", "speaker": "defence", "text": "We contest mens rea, not invoice variance.", "tactical_note": "Preserve credibility."}
+  ]
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "suitcase"
+version = "0.1.0"
+description = "Simulation and research workbench for case prep, courtroom Q&A, and draft element matrices."
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2.7",
+  "streamlit>=1.36",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

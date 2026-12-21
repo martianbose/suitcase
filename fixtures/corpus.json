@@ -1,0 +1,20 @@
+[
+  {"doc_id": "CODE-420", "kind": "code_section", "title": "Fraudulent Misrepresentation", "effective_date": "2020-01-01", "valid_pin_cites": ["s. 420(1)", "s. 420(2)"], "elements_addressed": ["material_misrepresentation", "mens_rea"]},
+  {"doc_id": "CODE-421", "kind": "code_section", "title": "Aggravated Customs Valuation Offences", "effective_date": "2021-06-01", "valid_pin_cites": ["s. 421(a)"], "elements_addressed": ["intent_to_evade"]},
+  {"doc_id": "CODE-120B", "kind": "code_section", "title": "Criminal Conspiracy Elements", "effective_date": "2018-01-01", "valid_pin_cites": ["s. 120B(1)"], "elements_addressed": ["agreement"]},
+  {"doc_id": "EVID-65B", "kind": "code_section", "title": "Admissibility of Electronic Records", "effective_date": "2019-01-01", "valid_pin_cites": ["s. 65B(2)", "s. 65B(4)"], "elements_addressed": ["exhibit_admissibility"]},
+  {"doc_id": "EVID-101", "kind": "code_section", "title": "Burden of Proof", "effective_date": "2015-01-01", "valid_pin_cites": ["s. 101(1)"], "elements_addressed": ["burden_of_proof"]},
+  {"doc_id": "RULE-04", "kind": "handbook_rule", "title": "Good-Faith Reliance on Brokers", "effective_date": "2022-01-01", "valid_pin_cites": ["r. 4.2", "r. 4.5"], "elements_addressed": ["mens_rea"]},
+  {"doc_id": "RULE-07", "kind": "handbook_rule", "title": "Chain of Custody for Emails", "effective_date": "2022-01-01", "valid_pin_cites": ["r. 7.1"], "elements_addressed": ["exhibit_admissibility"]},
+  {"doc_id": "RULE-09", "kind": "handbook_rule", "title": "Currency Rounding vs. Undervaluation", "effective_date": "2023-03-01", "valid_pin_cites": ["r. 9.3"], "elements_addressed": ["material_misrepresentation"]},
+  {"doc_id": "RULE-11", "kind": "handbook_rule", "title": "Oral Argument Concessions", "effective_date": "2021-01-01", "valid_pin_cites": ["r. 11.1"], "elements_addressed": ["procedural_record"]},
+  {"doc_id": "RULE-14", "kind": "handbook_rule", "title": "Draft Judgment Structure", "effective_date": "2024-01-01", "valid_pin_cites": ["r. 14.2"], "elements_addressed": ["draft_review"]},
+  {"doc_id": "RULE-18", "kind": "handbook_rule", "title": "Superseded Pricing Circulars", "effective_date": "2017-01-01", "superseded_by": "2023-01-01", "valid_pin_cites": ["r. 18.1"], "elements_addressed": ["material_misrepresentation"]},
+  {"doc_id": "RULE-20", "kind": "handbook_rule", "title": "Sentencing Factors", "effective_date": "2020-01-01", "valid_pin_cites": ["r. 20.4"], "elements_addressed": ["relief"]},
+  {"doc_id": "CASE-2021-014", "kind": "case", "title": "State v. Harbor Freight", "effective_date": "2021-05-10", "valid_pin_cites": ["p. 8, para. 3", "p. 12, para. 4"], "elements_addressed": ["mens_rea"]},
+  {"doc_id": "CASE-2019-088", "kind": "case", "title": "Mercantile Imports v. Revenue Board", "effective_date": "2019-11-02", "valid_pin_cites": ["p. 15, para. 2"], "elements_addressed": ["mens_rea"]},
+  {"doc_id": "CASE-2010-002", "kind": "case", "title": "Crown v. OldPort Shipping", "effective_date": "2010-02-19", "overruled_by": "CASE-2021-014", "valid_pin_cites": ["p. 4"], "elements_addressed": ["mens_rea"]},
+  {"doc_id": "CASE-2022-031", "kind": "case", "title": "Port Authority v. Crestline", "effective_date": "2022-08-14", "valid_pin_cites": ["p. 3, para. 1"], "elements_addressed": ["material_misrepresentation"]},
+  {"doc_id": "CASE-2023-009", "kind": "case", "title": "State v. Northstar Customs", "effective_date": "2023-04-22", "valid_pin_cites": ["p. 19, para. 6"], "elements_addressed": ["intent_to_evade"]},
+  {"doc_id": "CASE-2024-003", "kind": "case", "title": "In re Electronic Ledger Certs", "effective_date": "2024-01-12", "valid_pin_cites": ["p. 6, para. 2"], "elements_addressed": ["exhibit_admissibility"]}
+]

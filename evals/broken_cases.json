@@ -1,0 +1,19 @@
+{
+  "cases": [
+    {
+      "name": "overruled_precedent",
+      "arg": {"arg_id": "E1", "side": "prosecution", "target_element": "mens_rea", "claim": "OldPort controls.", "doc_id": "CASE-2010-002", "pin_cite": "p. 4", "exhibit_ids": ["EX-04"]},
+      "expected_code": "OVERRULED_PRECEDENT"
+    },
+    {
+      "name": "bad_pin_cite",
+      "arg": {"arg_id": "E2", "side": "prosecution", "target_element": "mens_rea", "claim": "Fabricated pinpoint.", "doc_id": "CASE-2021-014", "pin_cite": "p. 999, para. 0", "exhibit_ids": ["EX-04"]},
+      "expected_code": "INVALID_PIN_CITE"
+    },
+    {
+      "name": "inadmissible_exhibit",
+      "arg": {"arg_id": "E3", "side": "prosecution", "target_element": "mens_rea", "claim": "Relies on excluded memo.", "doc_id": "CASE-2021-014", "pin_cite": "p. 8, para. 3", "exhibit_ids": ["EX-BAD"]},
+      "expected_code": "INADMISSIBLE_EXHIBIT"
+    }
+  ]
+}
